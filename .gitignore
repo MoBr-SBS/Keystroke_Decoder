@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE (keep the shared PyCharm project files, ignore personal ones)
+.idea/workspace.xml
+.idea/shelf/
+.idea/deployment.xml
+.vscode/
+
+# Recordings and exports (may contain your own typing)
+*.wav
+*.mp3
+*.ogg
+*.flac
+keystrokes*.txt
+keystrokes*.csv
+
+# Saved manual edits belong to the recordings above
+*.annotations.json
