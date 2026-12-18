@@ -96,20 +96,6 @@ A full explanation of every step is in **[docs/method.md](docs/method.md)**.
 | ![Detection and grouping settings](docs/images/controls.png) | ![Keystroke table and index sequence](docs/images/output.png) |
 | Detection, grouping and output settings. | Every keystroke with its index, and the finished sequence. |
 
-> **Adding your own screenshots:** put PNG files into
-> [`docs/images/`](docs/images/) and link them like
-> `![Description](docs/images/my-screenshot.png)`. The file
-> [docs/images/README.md](docs/images/README.md) lists the existing images and
-> has tips for good screenshots.
-
-<!--
-  Space for screenshots of your own experiments, for example:
-
-  ### My first real recording
-  ![My recording](docs/images/my-recording.png)
--->
-
----
 
 ## Installation
 
